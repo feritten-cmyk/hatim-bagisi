@@ -1,0 +1,2 @@
+# hatim-bagisi
+hatim bağışlama
